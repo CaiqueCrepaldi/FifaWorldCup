@@ -1,10 +1,12 @@
+import logo2026 from '../assets/logo-2026.svg'
+
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <p className="footer-logo">⚽ FIFA 2026</p>
+            <img src={logo2026} alt="FIFA World Cup 2026" className="footer-logo-img" />
             <p>Projeto portfólio demonstrando domínio de React, TypeScript e CSS profissional.</p>
           </div>
           <div className="footer-col">

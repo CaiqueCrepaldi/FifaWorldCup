@@ -157,9 +157,18 @@ O script roda o build e envia o conteúdo de `dist/` para a branch `gh-pages`.
 
 ---
 
+## 🙏 Créditos
+
+- Emblema da Copa do Mundo FIFA 2026 — [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_emblem_(with_wordmark).svg), licença **CC BY-SA 4.0**
+- Bandeiras — [FlagCDN](https://flagcdn.com)
+- Ícones — [Tabler Icons](https://tabler.io/icons)
+- Fotos de jogadores — API REST da [Wikipédia](https://www.wikipedia.org)
+
+---
+
 ## 📄 Licença
 
-Distribuído sob a licença **MIT**. Sinta-se livre para usar, estudar e adaptar.
+O código deste projeto é distribuído sob a licença **MIT** (veja o arquivo [LICENSE](LICENSE)). Marcas, emblemas e nomes relacionados à FIFA pertencem aos seus respectivos detentores e são usados aqui apenas para fins ilustrativos/educacionais.
 
 ---
 

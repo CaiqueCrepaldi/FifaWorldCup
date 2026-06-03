@@ -136,8 +136,15 @@ a { color: inherit; text-decoration: none }
   transition: color 0.2s;
 }
 .nav-logo:hover { color: var(--gold) }
-.nav-logo-ball { font-size: 20px }
 .nav-logo strong { color: var(--gold) }
+.nav-logo-img {
+  height: 34px;
+  width: auto;
+  display: block;
+  filter: brightness(0) invert(1);
+  transition: transform 0.2s;
+}
+.nav-logo:hover .nav-logo-img { transform: scale(1.05) }
 
 .nav-links {
   display: flex;
@@ -206,6 +213,16 @@ a { color: inherit; text-decoration: none }
     repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(255,255,255,0.025) 60px, rgba(255,255,255,0.025) 61px),
     repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255,255,255,0.025) 60px, rgba(255,255,255,0.025) 61px);
   background-size: 61px 61px;
+}
+.hero-watermark {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(70vw, 620px);
+  opacity: 0.05;
+  filter: brightness(0) invert(1);
+  pointer-events: none;
+  user-select: none;
 }
 .hero-overlay {
   position: absolute;
@@ -1220,11 +1237,13 @@ a { color: inherit; text-decoration: none }
   gap: 48px;
   margin-bottom: 40px;
 }
-.footer-brand .footer-logo {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 28px;
-  color: var(--white);
-  margin-bottom: 12px;
+.footer-brand .footer-logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
+  margin-bottom: 16px;
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
 }
 .footer-brand p {
   font-size: 13px;

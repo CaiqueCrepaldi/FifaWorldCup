@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react'
+import logo2026 from '../assets/logo-2026.svg'
 
 interface StatItem { count: number; label: string }
 const STATS: StatItem[] = [
@@ -75,6 +76,7 @@ export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero-bg-pattern" aria-hidden="true" />
+      <img src={logo2026} className="hero-watermark" alt="" aria-hidden="true" />
       <div className="hero-overlay" aria-hidden="true" />
       <div className="hero-content">
         <div className="hero-badge hero-anim">

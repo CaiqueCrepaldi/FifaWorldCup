@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import logo2026 from '../assets/logo-2026.svg'
 
 const LINKS = [
   { href: '#sobre', label: 'Torneio' },
@@ -44,9 +45,8 @@ export default function Nav() {
   return (
     <nav id="main-nav" className={`main-nav${visible ? ' visible' : ''}`} aria-label="Navegação principal">
       <div className="nav-container">
-        <a href="#hero" className="nav-logo" onClick={e => smoothScroll(e, '#hero')}>
-          <span className="nav-logo-ball">⚽</span>
-          <span>FIFA <strong>2026</strong></span>
+        <a href="#hero" className="nav-logo" onClick={e => smoothScroll(e, '#hero')} aria-label="Copa do Mundo FIFA 2026 — início">
+          <img src={logo2026} alt="FIFA World Cup 2026" className="nav-logo-img" />
         </a>
         <ul className={`nav-links${menuOpen ? ' open' : ''}`} id="nav-links">
           {LINKS.map(l => (
