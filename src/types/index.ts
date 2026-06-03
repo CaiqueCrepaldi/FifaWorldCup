@@ -16,8 +16,14 @@ export interface Team {
   color: string
 }
 
+export interface GroupTeam {
+  id: string
+  name: string
+  flagCode: string
+}
+
 export interface Group {
-  teams: string[]
+  teams: GroupTeam[]
 }
 
 export interface HistoryEntry {

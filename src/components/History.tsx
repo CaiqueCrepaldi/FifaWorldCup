@@ -1,6 +1,31 @@
 import { useEffect, useRef } from 'react'
 import { HISTORY } from '../data/history'
 
+const FLAG_CODE: Record<string, string> = {
+  'Uruguai': 'uy', 'Itália': 'it', 'França': 'fr', 'Brasil': 'br',
+  'Suíça': 'ch', 'Alemanha Ocidental': 'de', 'Alemanha': 'de',
+  'Suécia': 'se', 'Chile': 'cl', 'Inglaterra': 'gb-eng', 'México': 'mx',
+  'Argentina': 'ar', 'Espanha': 'es', 'Estados Unidos': 'us',
+  'EUA · Canadá · México': 'us', 'Japão / Coreia do Sul': 'jp',
+  'África do Sul': 'za', 'Rússia': 'ru', 'Catar': 'qa',
+}
+
+function TlFlag({ country, size = 18 }: { country: string; size?: number }) {
+  const code = FLAG_CODE[country]
+  if (!code) return null
+  return (
+    <img
+      src={`https://flagcdn.com/w40/${code}.png`}
+      srcSet={`https://flagcdn.com/w80/${code}.png 2x`}
+      width={Math.round(size * 1.43)}
+      height={size}
+      alt={country}
+      style={{ borderRadius: 2, objectFit: 'cover', flexShrink: 0, display: 'inline-block' }}
+      onError={e => { (e.target as HTMLImageElement).style.display = 'none' }}
+    />
+  )
+}
+
 export default function History() {
   const containerRef = useRef<HTMLDivElement>(null)
 
@@ -52,7 +77,7 @@ export default function History() {
                   <div className="tl-header">
                     <span className="tl-year">{edition.year}</span>
                     <div className="tl-host">
-                      <span className="tl-host-flag">{edition.hostFlag}</span>
+                      <TlFlag country={edition.host} />
                       <span>{edition.host}</span>
                     </div>
                     <span className="tl-teams-count">
@@ -62,13 +87,13 @@ export default function History() {
 
                   {edition.champion !== '?' ? (
                     <div className="tl-champion-row">
-                      <span className="tl-champ-flag">{edition.champFlag}</span>
+                      <TlFlag country={edition.champion} size={22} />
                       <span className="tl-champ-name">{edition.champion}</span>
                       <span className="tl-champ-label">{isCurrent ? 'A disputar' : 'Campeão'}</span>
                     </div>
                   ) : (
                     <div className="tl-champion-row">
-                      <span className="tl-champ-flag">🏆</span>
+                      <span style={{ fontSize: 20 }}>🏆</span>
                       <span className="tl-champ-name tl-champ-pending">Torneio ainda não disputado</span>
                     </div>
                   )}

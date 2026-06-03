@@ -4,6 +4,8 @@ const LINKS = [
   { href: '#sobre', label: 'Torneio' },
   { href: '#grupos', label: 'Grupos' },
   { href: '#selecoes', label: 'Seleções' },
+  { href: '#craques', label: 'Craques' },
+  { href: '#simulador', label: 'Simulador' },
   { href: '#historia', label: 'História' },
 ]
 

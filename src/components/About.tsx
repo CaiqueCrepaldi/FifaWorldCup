@@ -9,9 +9,9 @@ const PHASES = [
 ]
 
 const HOSTS = [
-  { flag: '🇺🇸', name: 'Estados Unidos', detail: '11 estádios — 60 jogos', cities: 'Nova York/NJ · Los Angeles · Dallas · São Francisco · Miami · Atlanta · Seattle · Kansas City · Houston · Filadélfia · Boston' },
-  { flag: '🇲🇽', name: 'México', detail: '3 estádios — 10 jogos', cities: 'Cidade do México · Guadalajara · Monterrey' },
-  { flag: '🇨🇦', name: 'Canadá', detail: '2 estádios — 13 jogos', cities: 'Toronto · Vancouver' },
+  { flagCode: 'us', name: 'Estados Unidos', detail: '11 estádios — 60 jogos', cities: 'Nova York/NJ · Los Angeles · Dallas · São Francisco · Miami · Atlanta · Seattle · Kansas City · Houston · Filadélfia · Boston' },
+  { flagCode: 'mx', name: 'México', detail: '3 estádios — 10 jogos', cities: 'Cidade do México · Guadalajara · Monterrey' },
+  { flagCode: 'ca', name: 'Canadá', detail: '2 estádios — 13 jogos', cities: 'Toronto · Vancouver' },
 ]
 
 export default function About() {
@@ -77,7 +77,13 @@ export default function About() {
             {HOSTS.map(h => (
               <div className="host-card" key={h.name}>
                 <div className="host-top">
-                  <span className="host-flag-emoji">{h.flag}</span>
+                  <img
+                    src={`https://flagcdn.com/w80/${h.flagCode}.png`}
+                    srcSet={`https://flagcdn.com/w160/${h.flagCode}.png 2x`}
+                    width={60} height={42}
+                    alt={h.name}
+                    style={{ borderRadius: 4, objectFit: 'cover', flexShrink: 0, boxShadow: '0 1px 4px rgba(0,0,0,0.15)' }}
+                  />
                   <div>
                     <h4>{h.name}</h4>
                     <p>{h.detail}</p>

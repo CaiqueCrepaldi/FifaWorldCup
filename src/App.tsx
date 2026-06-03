@@ -6,6 +6,8 @@ import About from './components/About'
 import Groups from './components/Groups'
 import Teams from './components/Teams'
 import TeamModal from './components/TeamModal'
+import Legends from './components/Legends'
+import Simulator from './components/Simulator'
 import History from './components/History'
 import Footer from './components/Footer'
 
@@ -30,6 +32,8 @@ export default function App() {
         <About />
         <Groups onTeamClick={openModal} />
         <Teams onTeamClick={openModal} />
+        <Legends />
+        <Simulator />
         <History />
       </main>
       <Footer />

@@ -71,25 +71,28 @@ export default function Groups({ onTeamClick }: Props) {
                 <span className="group-label">Grupo {letter}</span>
               </div>
               <ul className="group-card__teams">
-                {group.teams.map(id => {
-                  const t = TEAMS[id]
-                  if (!t) return null
+                {group.teams.map(gt => {
+                  const fullTeam = TEAMS[gt.id]
+                  const isPlayoff = gt.flagCode === ''
                   return (
                     <li
-                      key={id}
-                      className="team-row"
-                      role="button"
-                      tabIndex={0}
-                      aria-label={`Ver histórico de ${t.name}`}
-                      onClick={() => onTeamClick(t)}
-                      onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onTeamClick(t) } }}
+                      key={gt.id}
+                      className={`team-row${fullTeam ? '' : ' team-row--no-detail'}`}
+                      role={fullTeam ? 'button' : undefined}
+                      tabIndex={fullTeam ? 0 : undefined}
+                      aria-label={fullTeam ? `Ver histórico de ${gt.name}` : undefined}
+                      onClick={() => fullTeam && onTeamClick(fullTeam)}
+                      onKeyDown={e => { if (fullTeam && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); onTeamClick(fullTeam) } }}
                     >
-                      <FlagImg code={t.flagCode} name={t.name} />
-                      <span className="team-row-name">{t.name}</span>
-                      {t.titles > 0 && (
-                        <span className="team-row-titles" title={`${t.titles}× campeão`}>🏆</span>
+                      {isPlayoff
+                        ? <span className="flag-img flag-img--sm playoff-badge">?</span>
+                        : <FlagImg code={gt.flagCode} name={gt.name} />
+                      }
+                      <span className="team-row-name">{gt.name}</span>
+                      {fullTeam && fullTeam.titles > 0 && (
+                        <span className="team-row-titles" title={`${fullTeam.titles}× campeão`}>🏆</span>
                       )}
-                      <i className="ti ti-chevron-right team-row-arrow" aria-hidden="true" />
+                      {fullTeam && <i className="ti ti-chevron-right team-row-arrow" aria-hidden="true" />}
                     </li>
                   )
                 })}

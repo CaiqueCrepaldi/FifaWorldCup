@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 
 interface StatItem { count: number; label: string }
 const STATS: StatItem[] = [
@@ -63,14 +63,14 @@ export default function Hero() {
       <div className="hero-bg-pattern" aria-hidden="true" />
       <div className="hero-overlay" aria-hidden="true" />
       <div className="hero-content">
-        <div className="hero-badge reveal-up">
+        <div className="hero-badge hero-anim">
           <i className="ti ti-trophy-filled" />
           FIFA WORLD CUP 2026
         </div>
-        <h1 className="hero-title reveal-up delay-1">
+        <h1 className="hero-title hero-anim hero-anim--d1">
           COPA DO<br />MUNDO<br /><span className="hero-year">2026</span>
         </h1>
-        <p className="hero-subtitle reveal-up delay-2">
+        <p className="hero-subtitle hero-anim hero-anim--d2">
           <span className="hero-hosts">
             <span>🇺🇸 Estados Unidos</span>
             <span className="dot">·</span>
@@ -80,15 +80,15 @@ export default function Hero() {
           </span>
           <span className="hero-dates">11 de junho — 19 de julho de 2026</span>
         </p>
-        <div className="hero-stats reveal-up delay-3">
+        <div className="hero-stats hero-anim hero-anim--d3">
           {STATS.map((s, i) => (
-            <>
-              {i > 0 && <div key={`sep-${i}`} className="hero-stat-sep" />}
-              <StatCounter key={s.label} {...s} />
-            </>
+            <React.Fragment key={s.label}>
+              {i > 0 && <div className="hero-stat-sep" />}
+              <StatCounter {...s} />
+            </React.Fragment>
           ))}
         </div>
-        <a href="#sobre" className="hero-cta reveal-up delay-4" onClick={smoothScroll}>
+        <a href="#sobre" className="hero-cta hero-anim hero-anim--d4" onClick={smoothScroll}>
           Explorar o torneio
           <i className="ti ti-arrow-down" />
         </a>
