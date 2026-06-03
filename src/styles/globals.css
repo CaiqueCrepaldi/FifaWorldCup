@@ -268,6 +268,12 @@ a { color: inherit; text-decoration: none }
   font-weight: 500;
   color: var(--white);
 }
+.hero-host { display: inline-flex; align-items: center; gap: 7px }
+.hero-host-flag {
+  width: 24px; height: 16px;
+  border-radius: 3px; object-fit: cover;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+}
 .dot { color: var(--gold); font-size: 10px }
 .hero-dates { font-size: 13px; letter-spacing: 0.04em }
 

@@ -25,6 +25,20 @@ function useCounter(target: number, duration = 1400, active: boolean) {
   return value
 }
 
+function HostFlag({ code, name }: { code: string; name: string }) {
+  return (
+    <img
+      src={`https://flagcdn.com/w40/${code}.png`}
+      srcSet={`https://flagcdn.com/w80/${code}.png 2x`}
+      width={24}
+      height={16}
+      alt={name}
+      className="hero-host-flag"
+      onError={e => { (e.target as HTMLImageElement).style.display = 'none' }}
+    />
+  )
+}
+
 function StatCounter({ count, label }: StatItem) {
   const [active, setActive] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
@@ -72,11 +86,11 @@ export default function Hero() {
         </h1>
         <p className="hero-subtitle hero-anim hero-anim--d2">
           <span className="hero-hosts">
-            <span>🇺🇸 Estados Unidos</span>
+            <span className="hero-host"><HostFlag code="us" name="Estados Unidos" /> Estados Unidos</span>
             <span className="dot">·</span>
-            <span>🇨🇦 Canadá</span>
+            <span className="hero-host"><HostFlag code="ca" name="Canadá" /> Canadá</span>
             <span className="dot">·</span>
-            <span>🇲🇽 México</span>
+            <span className="hero-host"><HostFlag code="mx" name="México" /> México</span>
           </span>
           <span className="hero-dates">11 de junho — 19 de julho de 2026</span>
         </p>
