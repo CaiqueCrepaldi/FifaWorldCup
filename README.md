@@ -50,7 +50,7 @@ Um simulador completo em **3 fases**, com lógica de negócio separada da interf
    4. Confronto direto (pontos → saldo → gols pró entre os empatados)
    5. Fair play · 6. Sorteio
 2. **Terceiros colocados** — ranking unificado dos 12 terceiros; os **8 melhores** avançam (pontos → saldo → gols pró → fair play).
-3. **Mata-mata** — chaveamento automático das oitavas à final, com disputa de 3º lugar e campeão.
+3. **Mata-mata** — chaveamento automático dos 16-avos de final (Rodada de 32) à final, passando por oitavas, quartas e semifinais, com disputa de 3º lugar e campeão.
 
 Inclui botões para **sortear resultados** (aleatórios) e **limpar**, facilitando testar cenários.
 

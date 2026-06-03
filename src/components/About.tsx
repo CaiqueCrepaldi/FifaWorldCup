@@ -2,9 +2,10 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const PHASES = [
   { icon: 'ti-layout-grid', title: 'Fase de Grupos', desc: '12 grupos × 4 seleções · 48 jogos', count: 48 },
-  { icon: 'ti-swords', title: 'Oitavas de Final', desc: 'Top 2 de cada grupo + 8 melhores 3ºs', count: 32 },
-  { icon: 'ti-bolt', title: 'Quartas de Final', desc: '8 jogos eliminatórios', count: 16 },
-  { icon: 'ti-flame', title: 'Semifinais', desc: '4 jogos', count: 8 },
+  { icon: 'ti-swords', title: '16-avos de Final', desc: 'Top 2 dos grupos + 8 melhores 3ºs · 16 jogos', count: 32 },
+  { icon: 'ti-bolt', title: 'Oitavas de Final', desc: '8 jogos eliminatórios', count: 16 },
+  { icon: 'ti-flame', title: 'Quartas de Final', desc: '4 jogos eliminatórios', count: 8 },
+  { icon: 'ti-medal', title: 'Semifinais', desc: '2 jogos', count: 4 },
   { icon: 'ti-trophy', title: 'Final', desc: 'MetLife Stadium · 19 jul 2026', count: 2, isFinal: true },
 ]
 

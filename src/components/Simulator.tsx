@@ -447,7 +447,7 @@ export default function Simulator() {
           <>
             <div className="sim-bracket">
               <div className="sim-round">
-                <h3 className="sim-round-title">Oitavas de Final</h3>
+                <h3 className="sim-round-title">16-avos de Final</h3>
                 <div className="sim-round-grid">
                   {R32_PAIRS.map(([srcA, srcB], i) => (
                     <MatchCard key={i} teamA={getR32Team(srcA)} teamB={getR32Team(srcB)} winner={r32[i]} onPick={team => pickR32(i, team)} />
@@ -456,7 +456,7 @@ export default function Simulator() {
               </div>
 
               <div className="sim-round">
-                <h3 className="sim-round-title">Quartas de Final</h3>
+                <h3 className="sim-round-title">Oitavas de Final</h3>
                 <div className="sim-round-grid">
                   {r16Teams.map((m, i) => (
                     <MatchCard key={i} teamA={m.a} teamB={m.b} winner={r16[i]} onPick={team => pickR16(i, team)} />
@@ -465,7 +465,7 @@ export default function Simulator() {
               </div>
 
               <div className="sim-round">
-                <h3 className="sim-round-title">Semifinais</h3>
+                <h3 className="sim-round-title">Quartas de Final</h3>
                 <div className="sim-round-grid sim-round-grid--sm">
                   {qfTeams.map((m, i) => (
                     <MatchCard key={i} teamA={m.a} teamB={m.b} winner={qf[i]} onPick={team => pickQf(i, team)} />
@@ -474,7 +474,7 @@ export default function Simulator() {
               </div>
 
               <div className="sim-round">
-                <h3 className="sim-round-title">Final & 3º Lugar</h3>
+                <h3 className="sim-round-title">Semifinais</h3>
                 <div className="sim-round-grid sim-round-grid--sm">
                   {sfTeams.map((m, i) => (
                     <MatchCard key={i} teamA={m.a} teamB={m.b} winner={sf[i]} onPick={team => pickSf(i, team)} />
