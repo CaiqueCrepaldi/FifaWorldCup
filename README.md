@@ -33,6 +33,7 @@ A versão inicial foi feita em **JavaScript puro** (HTML/CSS/JS). Conforme o pro
 ## ✨ Funcionalidades
 
 - 🎬 **Hero animado** — abertura com contadores animados (48 seleções, 12 grupos, 104 jogos, 3 sedes)
+- ⏳ **Contagem regressiva em tempo real** — timer (dias/horas/min/seg) até a abertura, 11/06/2026 às 16h (Brasília)
 - 🌎 **Sobre o torneio** — países-sede, datas e o novo formato de 48 seleções
 - 🅰️ **Fase de grupos** — os 12 grupos oficiais do sorteio de 2026, com modal de detalhes por seleção
 - ⭐ **Seleções** — cards das principais favoritas, com fotos de jogadores via API da Wikipédia

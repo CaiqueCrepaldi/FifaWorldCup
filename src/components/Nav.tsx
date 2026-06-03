@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import logo2026 from '../assets/logo-2026.svg'
 
 const LINKS = [
+  { href: '#contagem', label: 'Contagem' },
   { href: '#sobre', label: 'Torneio' },
   { href: '#grupos', label: 'Grupos' },
   { href: '#selecoes', label: 'Seleções' },

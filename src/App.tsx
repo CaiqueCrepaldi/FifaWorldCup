@@ -2,6 +2,7 @@ import { useState, useCallback } from 'react'
 import type { Team } from './types'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
+import Countdown from './components/Countdown'
 import About from './components/About'
 import Groups from './components/Groups'
 import Teams from './components/Teams'
@@ -29,6 +30,7 @@ export default function App() {
       <Nav />
       <Hero />
       <main id="main-content">
+        <Countdown />
         <About />
         <Groups onTeamClick={openModal} />
         <Teams onTeamClick={openModal} />

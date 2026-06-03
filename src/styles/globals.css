@@ -375,6 +375,90 @@ a { color: inherit; text-decoration: none }
 }
 
 /* ============================================================
+   COUNTDOWN
+   ============================================================ */
+.countdown-section {
+  padding: 56px 0;
+  background:
+    radial-gradient(ellipse 60% 100% at 50% 0%, rgba(255,215,0,0.06), transparent 70%),
+    var(--green-900);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.countdown-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.countdown-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 18px;
+  background: rgba(255,215,0,0.1);
+  border: 1px solid rgba(255,215,0,0.3);
+  border-radius: var(--radius-full);
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.countdown-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(28px, 5vw, 44px);
+  color: var(--white);
+  letter-spacing: 0.5px;
+  line-height: 1;
+}
+.countdown-title--live { color: var(--gold) }
+.countdown-grid {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.cd-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 96px;
+  padding: 20px 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.cd-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(40px, 8vw, 64px);
+  line-height: 1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 2px 16px rgba(255,215,0,0.25);
+}
+.cd-lbl {
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+.countdown-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+}
+.countdown-date .ti { color: var(--gold) }
+
+/* ============================================================
    SECTION HEADER
    ============================================================ */
 .section-header {
