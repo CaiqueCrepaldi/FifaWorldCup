@@ -113,6 +113,7 @@ FifaWorldCup/
 │   ├── App.tsx             # Composição das seções
 │   ├── components/         # Componentes de UI
 │   │   ├── Hero.tsx        # Abertura animada
+│   │   ├── Countdown.tsx   # Contagem regressiva em tempo real
 │   │   ├── About.tsx       # Sobre o torneio
 │   │   ├── Groups.tsx      # Fase de grupos
 │   │   ├── Teams.tsx       # Seleções + TeamModal
@@ -125,10 +126,12 @@ FifaWorldCup/
 │   │   └── groupSimulator.ts   # Motor de cálculo (regras FIFA)
 │   ├── data/               # Dados (grupos, seleções, história, jogadores)
 │   ├── hooks/              # usePlayerPhoto, useScrollReveal
+│   ├── assets/             # Logo oficial 2026 (SVG)
 │   ├── styles/
 │   │   └── globals.css     # Design system + estilos
 │   └── types/              # Tipagens TypeScript
 ├── deploy.sh               # Script de publicação no GitHub Pages
+├── LICENSE                 # Licença MIT
 └── vite.config.ts
 ```
 
